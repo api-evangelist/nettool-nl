@@ -64,5 +64,154 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-NetTool is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://nettool.nl/
+NetTool (nettool.nl) is a security scanner and external monitoring service, published in English and Dutch, that shows what a domain or brand looks like from the outside. Anyone can check a website, link, email address, IP address, username or QR code for free and without an account, seeing domain age, hosting, abuse reports, breach exposure and brand lookalikes. Paid features add Domain Monitoring (alerts when DNS, mail security, certificates or reputation change), Brand Abuse Monitoring for lookalike domains, Certificate Transparency (CT) Search, a mail analyzer, integrations with Slack, Teams, PagerDuty and SIEMs, an HTTPS API for monitoring data and CT Search, and a connector for AI assistants such as ChatGPT and Claude.
+
+**Areas:** Company · Security · Domain Monitoring · Brand Protection · Certificate Transparency · Phishing Detection · Threat Intelligence · DNS · Email Security
+
+## NetTool on APIs.io
+
+Everything profiled for NetTool is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/nettool-nl/](https://apis.io/providers/nettool-nl/)** — or go straight to one of the APIs or properties below.
+
+### APIs (6)
+
+- [NetTool Account API](https://apis.io/apis/nettool-nl/nettool-nl-account-api/) — The Account API from NetTool, for account.
+- [NetTool Alerts API](https://apis.io/apis/nettool-nl/nettool-nl-alerts-api/) — The Alerts API from NetTool, for alerts.
+- [NetTool Brands API](https://apis.io/apis/nettool-nl/nettool-nl-brands-api/) — The Brands API from NetTool, for brands.
+- [NetTool Certificate Transparency API](https://apis.io/apis/nettool-nl/nettool-nl-certificate-transparency-api/) — The Certificate Transparency API from NetTool, for certificate transparency.
+- [NetTool Domains API](https://apis.io/apis/nettool-nl/nettool-nl-domains-api/) — The Domains API from NetTool, for domains.
+- [NetTool Triage API](https://apis.io/apis/nettool-nl/nettool-nl-triage-api/) — The Triage API from NetTool, for triage.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [NetTool Agentic Access](https://apis.io/agentic-access/nettool-nl/nettool-nl-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Nettool Nl Context](https://apis.io/jsonld/nettool-nl/nettool-nl-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [NetTool Openapi Overlay](https://apis.io/overlays/nettool-nl/nettool-nl-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [NetTool API Rules](https://apis.io/rules/nettool-nl/nettool-nl-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [NetTool Authentication](https://apis.io/security/nettool-nl/nettool-nl-authentication/)
+- [NetTool Domain Security](https://apis.io/security/nettool-nl/nettool-nl-domain-security/)
+- [NetTool Vulnerability Disclosure](https://apis.io/security/nettool-nl/nettool-nl-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [NetTool Scopes](https://apis.io/scopes/nettool-nl/nettool-nl-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [NetTool Plans Pricing](https://apis.io/plans/nettool-nl/nettool-nl-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [NetTool Rate Limits](https://apis.io/rate-limits/nettool-nl/nettool-nl-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://nettool.nl/)
+- [Documentation](https://nettool.nl/docs)
+- [Getting started](https://nettool.nl/docs/api)
+- [API reference](https://nettool.nl/developers/api)
+- [Pricing](https://nettool.nl/pricing)
+- [Support](https://nettool.nl/contact)
+- [Blog](https://nettool.nl/blog)
+- [Security](https://nettool.nl/contact#security)
+- [Terms of service](https://nettool.nl/terms)
+- [Privacy policy](https://nettool.nl/privacy)
+
+## API Evangelist rating
+
+**Kin Score 62.0** — strong · rubric 0.42.1 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 61.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 35.2 |
+| Developer ergonomics | 52.8 |
+| Access clarity | 48.5 |
+
+**Agent readiness 65.6** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 43.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/nettool-nl/](https://apis.io/providers/nettool-nl/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for NetTool: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/nettool-nl/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
